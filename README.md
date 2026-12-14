@@ -1,7 +1,10 @@
-<!-- Animated Header -->
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=F2B84B&center=true&vCenter=true&width=650&lines=Justin+Haynes+%7C+Finance;Equity+Research+%C2%B7+Quant+%C2%B7+Fintech;MS+Finance+%40+Georgia+State+'27" alt="Typing SVG" />
+<a href="https://claude.ai/artifact/LWhFQAmuiBqXFvNrHVEwmy"><img src="assets/exchange.svg" alt="Haynes Exchange: the opening bell rings and a bull charges. Click to ring the bell yourself." width="100%" /></a>
 </p>
+<p align="center">
+<img src="assets/ticker.svg" alt="Ticker of competition wins and milestones" width="100%" />
+</p>
+<p align="center"><a href="https://claude.ai/artifact/LWhFQAmuiBqXFvNrHVEwmy"><b>🔔 Ring the opening bell at the Haynes Exchange →</b></a></p>
 
 ---
 
@@ -25,6 +28,11 @@
 </p>
 
 ---
+
+### 📊 Career Trajectory
+<p align="center">
+<img src="assets/career.svg" alt="Career trajectory chart: Delta, Swissport, Georgia State, competition wins, 2027 CFA Research Challenge" width="100%" />
+</p>
 
 ### 📊 GitHub Stats
 <p align="center">
